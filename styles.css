@@ -1,7 +1,68 @@
+@font-face {
+	font-family: "Cursed Timer";
+	src: url("./assets/fonts/CursedTimerUlil.ttf")
+}
+
+* {
+	box-sizing: border-box;
+}
+
 h1 {
 	color: green;
 }
 
 .container {
+	margin: 0 auto;
+	background: #1B244A;
 	display: flex;
+	color: #eee;
+	font-family: sans-serif;
+	font-weight: bold;
+	font-size: 30px;
+	min-width: 320px;
+	max-width: 720px;
+	flex-wrap: wrap;
+	gap: 40px;
+	padding: 30px;
+	justify-content: center;
+}
+
+.score-container {
+	background: black;
+	padding: 20px;
+	text-align: center;
+}
+
+.scoreplate {
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.team {
+	margin-bottom: 10px;
+}
+
+.score {
+	font-family: "Cursed Timer", sans-serif;
+	color: #F94F6D;
+}
+
+button {
+	font-family: "Cursed Timer", sans-serif;
+	background: transparent;
+	border: 1px solid #9AABD8;
+	border-radius: 5px;
+	color: #9AABD8;
+}
+
+button:hover {
+	cursor: pointer;
+}
+
+#reset {
+	font-family: sans-serif;
+	height: 40px;
+	align-self: center;
 }
